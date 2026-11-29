@@ -1,0 +1,48 @@
+# References for video 009 · The Poor One
+# Rule: nothing ships until every source is checked and reviewer.approved is true.
+
+video: 009-the-poor-one
+sources:
+  - id: ibn-taymiyyah-faqir
+    type: poem (not Quran or hadith)
+    used_in: the whole song (0-49 s sung, its echo to 58.3 s; a TikTok sound added by the channel owner, NOT in our file);
+      the captions (12 chunks); the tag "IBN TAYMIYYAH (d. 728 AH)" (0.2-6.3 s); the end card
+    author: Ibn Taymiyyah (Shaykh al-Islam Ahmad ibn Abd al-Halim, d. 728 AH)
+    attribution_verified: yes
+    attribution_source: >-
+      Ibn al-Qayyim, Madarij as-Salikin, vol. 1 pp. 520-521 (the chapter on khushu'), after describing his teacher's
+      humility: "وبعث إلي في آخر عمره قاعدة في التفسير بخطه، وعلى ظهرها أبيات بخطه من نظمه" ("Near the end of his life he
+      sent me a treatise on tafsir in his own hand, and on its back verses in his hand, of his own composition"),
+      naming him just before as "شيخ الإسلام ابن تيمية". The verses follow.
+    link: https://islamweb.net/ar/library/content/119/208 (Madarij as-Salikin, part 1, fasl manzilat al-khushu', p. 520)
+    printed_text_first_4_verses: |
+      أنا الفقير إلى رب البريات ... أنا المسيكين في مجموع حالاتي
+      أنا الظلوم لنفسي وهي ظالمتي ... والخير إن يأتنا من عنده يأتي
+      لا أستطيع لنفسي جلب منفعة ... ولا عن النفس لي دفع المضرات
+      وليس لي دونه مولى يدبرني ... ولا شفيع إذا حاطت خطيئاتي
+    sung_text_variants: >-
+      The nasheed (and our captions, exactly as the channel owner gave them) differ slightly from that print:
+      "رب السماوات" for "رب البريات" (line 1), "المسكين" for "المسيكين", "في دفع" for "لي دفع", and the last half-line
+      "ولا شفيع إلى رب البريات" for "ولا شفيع إذا حاطت خطيئاتي". These are the singer's wording (versions with these
+      variants are widely circulated); the meaning is unchanged. The singer elongates "يأتنا" (the guide's own captions
+      spell it "يأتينا"); we keep the classical spelling the channel owner gave.
+    checked_on: 2026-11-29
+    checked_by: Claude (web search in Arabic; the Madarij page read)
+
+  - id: translation
+    type: English captions
+    text: the channel owner's own English lines, used exactly (split at the same places as the Arabic chunks)
+
+  - id: nasheed
+    type: a sung Arabic poem (TikTok sound)
+    used_in: 0-58.3 s, added by the channel owner in TikTok; NOT in our file (our file is sound design only)
+    caption_timing: the guide's own caption-change frames (12 chunks), read frame by frame from the guide
+    source_seen: the guide video carries the watermark "@ajnadmediafoundat" (TikTok)
+    voice_end: the last sung note ends ~49.0 s; an echo tail fades to ~58.3 s; TikTok's outro starts at 58.37 s
+    note: the guide recording (engine/public/audio/guide/faqir_guide.mp4) is for timing and the preview only, never exported or committed; its pictures are never used
+
+reviewer:
+  name: Arafat Rouf
+  role: channel owner
+  approved: pending
+  notes: ""

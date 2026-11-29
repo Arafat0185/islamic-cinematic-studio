@@ -1,0 +1,290 @@
+{
+ "shots": [
+  {
+   "at": 0.0,
+   "kind": "skyDive",
+   "world": "cliff",
+   "into": "fade"
+  },
+  {
+   "at": 3.4,
+   "kind": "duaRise",
+   "world": "cliff",
+   "into": "cut"
+  },
+  {
+   "at": 6.7,
+   "kind": "mHospital",
+   "world": "hospital",
+   "into": "whip"
+  },
+  {
+   "at": 8.2,
+   "kind": "mDesk",
+   "world": "room",
+   "into": "match"
+  },
+  {
+   "at": 9.6,
+   "kind": "mRain",
+   "world": "city",
+   "into": "match"
+  },
+  {
+   "at": 11.1,
+   "kind": "mCrowd",
+   "world": "city",
+   "into": "match"
+  },
+  {
+   "at": 12.9,
+   "kind": "window",
+   "world": "room",
+   "into": "whip"
+  },
+  {
+   "at": 15.0,
+   "kind": "shadow",
+   "world": "room",
+   "into": "cut"
+  },
+  {
+   "at": 17.0,
+   "kind": "phone",
+   "world": "room",
+   "into": "cut"
+  },
+  {
+   "at": 19.17,
+   "kind": "earthRain",
+   "world": "earth",
+   "into": "whip"
+  },
+  {
+   "at": 21.0,
+   "kind": "sprouts",
+   "world": "earth",
+   "into": "cut"
+  },
+  {
+   "at": 22.3,
+   "kind": "lightBreak",
+   "world": "earth",
+   "into": "cut"
+  },
+  {
+   "at": 23.7,
+   "kind": "doorOpen",
+   "world": "alley",
+   "into": "whip"
+  },
+  {
+   "at": 25.3,
+   "kind": "boulderPush",
+   "world": "mountain",
+   "into": "whip"
+  },
+  {
+   "at": 27.5,
+   "kind": "boulderSlip",
+   "world": "mountain",
+   "into": "cut"
+  },
+  {
+   "at": 29.3,
+   "kind": "fruitReach",
+   "world": "mountain",
+   "into": "cut"
+  },
+  {
+   "at": 31.63,
+   "kind": "stormWall",
+   "world": "dunes",
+   "into": "whip"
+  },
+  {
+   "at": 33.6,
+   "kind": "armRaise",
+   "world": "dunes",
+   "into": "cut"
+  },
+  {
+   "at": 35.4,
+   "kind": "umbrellaGone",
+   "world": "dunes",
+   "into": "cut"
+  },
+  {
+   "at": 37.73,
+   "kind": "stormPass",
+   "world": "dunes",
+   "into": "dissolve"
+  },
+  {
+   "at": 39.8,
+   "kind": "crossroads",
+   "world": "dunes",
+   "into": "cut"
+  },
+  {
+   "at": 41.8,
+   "kind": "lookUp",
+   "world": "dunes",
+   "into": "cut"
+  },
+  {
+   "at": 43.87,
+   "kind": "matLay",
+   "world": "dunes",
+   "into": "whip"
+  },
+  {
+   "at": 46.2,
+   "kind": "sujud",
+   "world": "dunes",
+   "into": "dissolve"
+  },
+  {
+   "at": 49.4,
+   "kind": "craneAway",
+   "world": "dunes",
+   "into": "cut"
+  },
+  {
+   "at": 53.6,
+   "kind": "stars",
+   "world": "dunes",
+   "into": "dissolve"
+  }
+ ],
+ "events": {
+  "duaUp": [
+   3.9,
+   6.2
+  ],
+  "slip": 28.35,
+  "release": 36.05,
+  "doorOpen": [
+   24.0,
+   25.2
+  ],
+  "thunder": [
+   19.4,
+   20.6,
+   32.4,
+   34.6
+  ],
+  "matDown": [
+   44.3,
+   45.8
+  ],
+  "sujudDown": 46.4,
+  "swell": [
+   6.7,
+   31.63,
+   47.0
+  ],
+  "transitions": [
+   [
+    3.4,
+    "cut"
+   ],
+   [
+    6.7,
+    "whip"
+   ],
+   [
+    8.2,
+    "match"
+   ],
+   [
+    9.6,
+    "match"
+   ],
+   [
+    11.1,
+    "match"
+   ],
+   [
+    12.9,
+    "whip"
+   ],
+   [
+    15.0,
+    "cut"
+   ],
+   [
+    17.0,
+    "cut"
+   ],
+   [
+    19.17,
+    "whip"
+   ],
+   [
+    21.0,
+    "cut"
+   ],
+   [
+    22.3,
+    "cut"
+   ],
+   [
+    23.7,
+    "whip"
+   ],
+   [
+    25.3,
+    "whip"
+   ],
+   [
+    27.5,
+    "cut"
+   ],
+   [
+    29.3,
+    "cut"
+   ],
+   [
+    31.63,
+    "whip"
+   ],
+   [
+    33.6,
+    "cut"
+   ],
+   [
+    35.4,
+    "cut"
+   ],
+   [
+    37.73,
+    "dissolve"
+   ],
+   [
+    39.8,
+    "cut"
+   ],
+   [
+    41.8,
+    "cut"
+   ],
+   [
+    43.87,
+    "whip"
+   ],
+   [
+    46.2,
+    "dissolve"
+   ],
+   [
+    49.4,
+    "cut"
+   ],
+   [
+    53.6,
+    "dissolve"
+   ]
+  ]
+ }
+}

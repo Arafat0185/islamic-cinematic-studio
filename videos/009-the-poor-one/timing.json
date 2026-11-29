@@ -1,0 +1,160 @@
+{
+ "fps": 30,
+ "voiceEnd": 49.0,
+ "clipEnd": 58.3,
+ "cardFrom": 58.0,
+ "length": 62.0,
+ "tag": [
+  0.2,
+  6.3
+ ],
+ "tagText": "IBN TAYMIYYAH (d. 728 AH)",
+ "cardAr": "أنا الفقير إلى رب البريات",
+ "cardBy": "Ibn Taymiyyah (d. 728 AH)",
+ "captions": [
+  {
+   "i": 0,
+   "ar": "أنا الفقير إلى",
+   "en": "I am the poor one in need",
+   "keys": [
+    "الفقير"
+   ],
+   "start": 0.133,
+   "end": 3.2,
+   "f0": 4,
+   "f1": 96
+  },
+  {
+   "i": 1,
+   "ar": "رب السماوات",
+   "en": "of the Lord of the heavens.",
+   "keys": [
+    "رب"
+   ],
+   "start": 3.5,
+   "end": 6.367,
+   "f0": 105,
+   "f1": 191
+  },
+  {
+   "i": 2,
+   "ar": "أنا المسكين في مجموع حالاتي",
+   "en": "I am the wretched one in all my states.",
+   "keys": [
+    "المسكين"
+   ],
+   "start": 6.7,
+   "end": 12.6,
+   "f0": 201,
+   "f1": 378
+  },
+  {
+   "i": 3,
+   "ar": "أنا الظلوم لنفسي وهي ظالمتي",
+   "en": "I have wronged myself, and my self wrongs me.",
+   "keys": [
+    "الظلوم"
+   ],
+   "start": 12.9,
+   "end": 18.867,
+   "f0": 387,
+   "f1": 566
+  },
+  {
+   "i": 4,
+   "ar": "والخير إن يأتنا",
+   "en": "And good, if it comes to us,",
+   "keys": [
+    "والخير"
+   ],
+   "start": 19.167,
+   "end": 22.0,
+   "f0": 575,
+   "f1": 660
+  },
+  {
+   "i": 5,
+   "ar": "من عنده يأتي",
+   "en": "comes from Him.",
+   "keys": [
+    "عنده"
+   ],
+   "start": 22.3,
+   "end": 25.0,
+   "f0": 669,
+   "f1": 750
+  },
+  {
+   "i": 6,
+   "ar": "لا أستطيع لنفسي جلب منفعة",
+   "en": "I cannot bring any benefit to myself,",
+   "keys": [
+    "لا أستطيع"
+   ],
+   "start": 25.3,
+   "end": 31.3,
+   "f0": 759,
+   "f1": 939
+  },
+  {
+   "i": 7,
+   "ar": "ولا عن النفس في دفع المضرات",
+   "en": "nor ward off harm from myself.",
+   "keys": [
+    "المضرات"
+   ],
+   "start": 31.633,
+   "end": 37.433,
+   "f0": 949,
+   "f1": 1123
+  },
+  {
+   "i": 8,
+   "ar": "وليس لي دونه",
+   "en": "I have no lord besides Him",
+   "keys": [
+    "دونه"
+   ],
+   "start": 37.733,
+   "end": 40.467,
+   "f0": 1132,
+   "f1": 1214
+  },
+  {
+   "i": 9,
+   "ar": "مولى يدبرني",
+   "en": "to govern my affairs,",
+   "keys": [
+    "مولى"
+   ],
+   "start": 40.767,
+   "end": 43.567,
+   "f0": 1223,
+   "f1": 1307
+  },
+  {
+   "i": 10,
+   "ar": "ولا شفيع إلى",
+   "en": "and no intercessor before",
+   "keys": [
+    "شفيع"
+   ],
+   "start": 43.867,
+   "end": 46.7,
+   "f0": 1316,
+   "f1": 1401
+  },
+  {
+   "i": 11,
+   "ar": "رب البريات",
+   "en": "the Lord of all creation.",
+   "keys": [
+    "رب البريات"
+   ],
+   "start": 47.0,
+   "end": 57.733,
+   "f0": 1410,
+   "f1": 1732
+  }
+ ]
+}

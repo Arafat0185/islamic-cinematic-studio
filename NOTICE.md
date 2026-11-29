@@ -101,3 +101,11 @@ recitation, no music). The guide is never committed (engine/public/audio/ is git
 its Arabic narration is a TikTok sound the channel owner adds in TikTok, and its pictures are never used. Our sound track
 is our own sound design (no music). The guide is never committed (engine/public/audio/ is git-ignored).
 The caption font Poppins (SIL Open Font License 1.1) is installed from npm (@fontsource/poppins).
+
+## Nasheed (video 009, "The Poor One")
+
+`engine/public/audio/guide/faqir_guide.mp4` (a TikTok video supplied by the channel owner, 2026-11-29; watermark
+@ajnadmediafoundat) is used only for timing (its caption-change frames) and for the local check file
+`The_Poor_One_PREVIEW.mp4`: its sung Arabic poem is a TikTok sound the channel owner adds in TikTok, and its pictures are
+never used. The poem is Ibn Taymiyyah's (d. 728 AH; Ibn al-Qayyim, Madarij as-Salikin 1/520-521). Our sound track is our
+own sound design (no music). The guide is never committed (engine/public/audio/ is git-ignored).
