@@ -10,6 +10,7 @@ import { Hold, HoldSamples, HOLD_FRAMES, HOLD_FPS } from "./scenes/hold/Hold";
 import { Lesson, LessonSamples, LESSON_FRAMES, LESSON_FPS } from "./scenes/lesson/Lesson";
 import { Prison, PrisonSamples, PRISON_FRAMES, PRISON_FPS } from "./scenes/prison/Prison";
 import { Faqir, FaqirSamples, FAQIR_FRAMES, FAQIR_FPS } from "./scenes/faqir/Faqir";
+import { Death, DeathSamples, DEATH_FRAMES, DEATH_FPS } from "./scenes/death/Death";
 import { Sirat, SiratSamples, SIRAT_FRAMES, SIRAT_FPS } from "./scenes/sirat/Sirat";
 import { Rest, RestSamples, REST_FRAMES, REST_FPS } from "./scenes/rest/Rest";
 import { TravellerMotionTest, MOTION_FRAMES, MOTION_FPS } from "./scenes/motion-test/TravellerMotionTest";
@@ -63,6 +64,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ThePrisonSamples" component={PrisonSamples} durationInFrames={PRISON_FRAMES} fps={PRISON_FPS} width={1080} height={1920} />
     <Composition id="ThePoorOne" component={Faqir} durationInFrames={FAQIR_FRAMES} fps={FAQIR_FPS} width={1080} height={1920} />
     <Composition id="ThePoorOneSamples" component={FaqirSamples} durationInFrames={FAQIR_FRAMES} fps={FAQIR_FPS} width={1080} height={1920} />
+    <Composition id="LiveAsYouWish" component={Death} durationInFrames={DEATH_FRAMES} fps={DEATH_FPS} width={1080} height={1920} />
+    <Composition id="LiveAsYouWishSamples" component={DeathSamples} durationInFrames={DEATH_FRAMES} fps={DEATH_FPS} width={1080} height={1920} />
     <Composition id="TheFirstQuestionQuran" component={Quran001} durationInFrames={QURAN001_FRAMES} fps={QURAN001_FPS} width={1080} height={1920} />
     {/* preview only: chosen frames of the Quran version, one per output frame (props {"samples": [frame, ...]}); as long as
         the video (Remotion clamps the frame to the composition's length), render it with --frames=0-<n-1> */}

@@ -109,3 +109,12 @@ The caption font Poppins (SIL Open Font License 1.1) is installed from npm (@fon
 `The_Poor_One_PREVIEW.mp4`: its sung Arabic poem is a TikTok sound the channel owner adds in TikTok, and its pictures are
 never used. The poem is Ibn Taymiyyah's (d. 728 AH; Ibn al-Qayyim, Madarij as-Salikin 1/520-521). Our sound track is our
 own sound design (no music). The guide is never committed (engine/public/audio/ is git-ignored).
+
+## Shouting and recitation (video 010, "Live As You Wish")
+
+`engine/public/audio/guide/death_guide.mp4` (a TikTok video supplied by the channel owner, 2026-11-30) is used only for
+timing (its caption-change frames and Whisper word times) and for the local check file `Live_As_You_Wish_PREVIEW.mp4`:
+its sound (a man shouting at a burial, then a recitation of At-Tahrim 66:8) is a TikTok sound the channel owner adds in
+TikTok, and its pictures (real people) are never used. The verse text and translation come from api.quran.com
+(Saheeh International; `videos/010-live-as-you-wish/quran/66_8.json`). Our sound track is our own sound design (no
+music). The guide is never committed (engine/public/audio/ is git-ignored).

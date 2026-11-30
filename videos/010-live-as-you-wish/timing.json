@@ -1,0 +1,329 @@
+{
+ "fps": 30,
+ "shoutEnd": 40.3,
+ "voiceEnd": 62.03,
+ "clipEnd": 62.05,
+ "cardFrom": 62.0,
+ "length": 65.0,
+ "tag": [
+  44.0,
+  50.4
+ ],
+ "tagText": "AT-TAHRIM 66:8",
+ "cardText": "Quran 66:8",
+ "verseKey": "66:8",
+ "shout": [
+  {
+   "i": 0,
+   "ar": "يا ابن آدم",
+   "en": "O SON OF ADAM",
+   "keys": [],
+   "start": 0.433,
+   "end": 3.033,
+   "f0": 13,
+   "f1": 91
+  },
+  {
+   "i": 1,
+   "ar": "عِشْ ما شِئْتَ فإنَّكَ ميِّتٌ",
+   "en": "LIVE AS YOU WISH - FOR YOU WILL SURELY DIE",
+   "keys": [
+    "DIE"
+   ],
+   "start": 3.033,
+   "end": 5.8,
+   "f0": 91,
+   "f1": 174
+  },
+  {
+   "i": 2,
+   "ar": "يا ابن آدم",
+   "en": "O SON OF ADAM",
+   "keys": [],
+   "start": 5.8,
+   "end": 7.4,
+   "f0": 174,
+   "f1": 222
+  },
+  {
+   "i": 3,
+   "ar": "مهما طال بك العمر",
+   "en": "NO MATTER HOW LONG YOU LIVE",
+   "keys": [],
+   "start": 7.4,
+   "end": 9.7,
+   "f0": 222,
+   "f1": 291
+  },
+  {
+   "i": 4,
+   "ar": "ومهما طالت بك الدنيا",
+   "en": "NO MATTER HOW LONG THE DUNYA LASTS",
+   "keys": [],
+   "start": 9.733,
+   "end": 11.333,
+   "f0": 292,
+   "f1": 340
+  },
+  {
+   "i": 5,
+   "ar": "فإنك ميت",
+   "en": "YOU WILL DIE",
+   "keys": [
+    "DIE"
+   ],
+   "start": 11.833,
+   "end": 14.133,
+   "f0": 355,
+   "f1": 424
+  },
+  {
+   "i": 6,
+   "ar": "فإنك ميت",
+   "en": "YOU WILL DIE",
+   "keys": [
+    "DIE"
+   ],
+   "start": 14.133,
+   "end": 16.033,
+   "f0": 424,
+   "f1": 481
+  },
+  {
+   "i": 7,
+   "ar": "فإنك ميت",
+   "en": "YOU WILL DIE",
+   "keys": [
+    "DIE"
+   ],
+   "start": 16.033,
+   "end": 17.567,
+   "f0": 481,
+   "f1": 527
+  },
+  {
+   "i": 8,
+   "ar": "ستترك الزوجة",
+   "en": "YOU WILL LEAVE YOUR WIFE",
+   "keys": [],
+   "start": 18.2,
+   "end": 19.8,
+   "f0": 546,
+   "f1": 594
+  },
+  {
+   "i": 9,
+   "ar": "وتترك الأولاد",
+   "en": "YOU WILL LEAVE THE CHILDREN",
+   "keys": [],
+   "start": 19.8,
+   "end": 21.533,
+   "f0": 594,
+   "f1": 646
+  },
+  {
+   "i": 10,
+   "ar": "وتترك متاع الحياة الدنيا",
+   "en": "AND LEAVE THE PLEASURES OF THIS WORLD",
+   "keys": [],
+   "start": 21.533,
+   "end": 24.267,
+   "f0": 646,
+   "f1": 728
+  },
+  {
+   "i": 11,
+   "ar": "وتنزل إلى قبرك",
+   "en": "AND GO DOWN INTO YOUR GRAVE",
+   "keys": [
+    "GRAVE"
+   ],
+   "start": 24.267,
+   "end": 26.267,
+   "f0": 728,
+   "f1": 788
+  },
+  {
+   "i": 12,
+   "ar": "فإن عملت خيرًا",
+   "en": "IF YOU DID GOOD",
+   "keys": [],
+   "start": 26.267,
+   "end": 28.133,
+   "f0": 788,
+   "f1": 844
+  },
+  {
+   "i": 13,
+   "ar": "كان قبرك روضة من رياض الجنة",
+   "en": "YOUR GRAVE WILL BE A GARDEN OF PARADISE",
+   "keys": [
+    "GRAVE"
+   ],
+   "start": 28.133,
+   "end": 31.433,
+   "f0": 844,
+   "f1": 943
+  },
+  {
+   "i": 14,
+   "ar": "وإن عملت غير ذلك",
+   "en": "AND IF YOU DID OTHERWISE",
+   "keys": [],
+   "start": 31.433,
+   "end": 33.633,
+   "f0": 943,
+   "f1": 1009
+  },
+  {
+   "i": 15,
+   "ar": "كان قبرك حفرة من حفر النار",
+   "en": "YOUR GRAVE WILL BE A PIT OF THE FIRE",
+   "keys": [
+    "GRAVE",
+    "FIRE"
+   ],
+   "start": 33.633,
+   "end": 37.067,
+   "f0": 1009,
+   "f1": 1112
+  },
+  {
+   "i": 16,
+   "ar": "أيها الناس",
+   "en": "O PEOPLE",
+   "keys": [],
+   "start": 37.067,
+   "end": 38.733,
+   "f0": 1112,
+   "f1": 1162
+  },
+  {
+   "i": 17,
+   "ar": "توبوا إلى الله",
+   "en": "REPENT TO ALLAH",
+   "keys": [
+    "REPENT"
+   ],
+   "start": 38.733,
+   "end": 41.2,
+   "f0": 1162,
+   "f1": 1236
+  }
+ ],
+ "verse": [
+  {
+   "i": 0,
+   "ar": "يَـٰٓأَيُّهَا",
+   "words": [
+    1
+   ],
+   "en": "O YOU",
+   "start": 44.067,
+   "end": 48.167,
+   "f0": 1322,
+   "f1": 1445
+  },
+  {
+   "i": 1,
+   "ar": "ٱلَّذِينَ",
+   "words": [
+    2
+   ],
+   "en": "WHO HAVE",
+   "start": 48.167,
+   "end": 49.233,
+   "f0": 1445,
+   "f1": 1477
+  },
+  {
+   "i": 2,
+   "ar": "ءَامَنُوا۟",
+   "words": [
+    3
+   ],
+   "en": "BELIEVED",
+   "start": 49.233,
+   "end": 50.433,
+   "f0": 1477,
+   "f1": 1513
+  },
+  {
+   "i": 3,
+   "ar": "تُوبُوٓا۟",
+   "words": [
+    4
+   ],
+   "en": "REPENT",
+   "start": 50.433,
+   "end": 52.233,
+   "f0": 1513,
+   "f1": 1567
+  },
+  {
+   "i": 4,
+   "ar": "إِلَى ٱللَّهِ",
+   "words": [
+    5,
+    6
+   ],
+   "en": "TO ALLĀH",
+   "start": 52.233,
+   "end": 53.633,
+   "f0": 1567,
+   "f1": 1609
+  },
+  {
+   "i": 5,
+   "ar": "تُوبُوٓا۟",
+   "words": [
+    4
+   ],
+   "en": "REPENT",
+   "start": 54.3,
+   "end": 57.067,
+   "f0": 1629,
+   "f1": 1712
+  },
+  {
+   "i": 6,
+   "ar": "إِلَى ٱللَّهِ",
+   "words": [
+    5,
+    6
+   ],
+   "en": "TO ALLĀH",
+   "start": 57.067,
+   "end": 58.133,
+   "f0": 1712,
+   "f1": 1744
+  },
+  {
+   "i": 7,
+   "ar": "تَوْبَةً",
+   "words": [
+    7
+   ],
+   "en": "WITH REPENTANCE",
+   "start": 58.133,
+   "end": 60.767,
+   "f0": 1744,
+   "f1": 1823
+  },
+  {
+   "i": 8,
+   "ar": "تَوْبَةً نَّصُوحًا",
+   "words": [
+    7,
+    8
+   ],
+   "en": "WITH SINCERE REPENTANCE",
+   "start": 60.767,
+   "end": 62.0,
+   "f0": 1823,
+   "f1": 1860
+  }
+ ],
+ "verseUsed": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةً نَّصُوحًا",
+ "translationUsed": "O you who have believed, repent to Allāh with sincere repentance."
+}

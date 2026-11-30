@@ -1,0 +1,446 @@
+{
+ "shots": [
+  {
+   "at": 0.0,
+   "kind": "skyCrash",
+   "world": "grave",
+   "into": "fade"
+  },
+  {
+   "at": 3.03,
+   "kind": "whipFaces",
+   "world": "grave",
+   "into": "whip"
+  },
+  {
+   "at": 4.6,
+   "kind": "fromGrave",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 5.8,
+   "kind": "whirl",
+   "world": "grave",
+   "into": "whip"
+  },
+  {
+   "at": 7.4,
+   "kind": "lifeYoung",
+   "world": "street",
+   "into": "cut"
+  },
+  {
+   "at": 8.05,
+   "kind": "lifeWork",
+   "world": "office",
+   "into": "cut"
+  },
+  {
+   "at": 8.7,
+   "kind": "lifeOld",
+   "world": "house",
+   "into": "cut"
+  },
+  {
+   "at": 9.3,
+   "kind": "snapGrave",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 9.73,
+   "kind": "dunyaFall",
+   "world": "void",
+   "into": "cut"
+  },
+  {
+   "at": 11.82,
+   "kind": "hitAbove",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 14.14,
+   "kind": "hitLower",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 16.02,
+   "kind": "hitSoil",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 16.79,
+   "kind": "crackGlow",
+   "world": "grave",
+   "into": "black"
+  },
+  {
+   "at": 18.2,
+   "kind": "houseBed",
+   "world": "house",
+   "into": "cut"
+  },
+  {
+   "at": 19.8,
+   "kind": "houseShoes",
+   "world": "house",
+   "into": "cut"
+  },
+  {
+   "at": 20.65,
+   "kind": "houseSwing",
+   "world": "house",
+   "into": "cut"
+  },
+  {
+   "at": 21.53,
+   "kind": "riches",
+   "world": "riches",
+   "into": "whip"
+  },
+  {
+   "at": 24.27,
+   "kind": "graveDrop",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 26.27,
+   "kind": "gardenOpen",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 28.13,
+   "kind": "gardenBloom",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 31.43,
+   "kind": "coldPit",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 33.63,
+   "kind": "fire",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 37.07,
+   "kind": "crowd360",
+   "world": "grave",
+   "into": "black"
+  },
+  {
+   "at": 38.73,
+   "kind": "repent",
+   "world": "grave",
+   "into": "cut"
+  },
+  {
+   "at": 41.0,
+   "kind": "lakeWide",
+   "world": "lake",
+   "into": "dissolve"
+  },
+  {
+   "at": 46.0,
+   "kind": "lakeClose",
+   "world": "lake",
+   "into": "dissolve"
+  },
+  {
+   "at": 50.43,
+   "kind": "masjidWalk",
+   "world": "masjid",
+   "into": "dissolve"
+  },
+  {
+   "at": 54.0,
+   "kind": "masjidSujud",
+   "world": "masjid",
+   "into": "dissolve"
+  },
+  {
+   "at": 57.07,
+   "kind": "lampRain",
+   "world": "lamp",
+   "into": "dissolve"
+  }
+ ],
+ "events": {
+  "blackFlash": [
+   [
+    16.72,
+    2
+   ],
+   [
+    36.93,
+    4
+   ]
+  ],
+  "whiteFlash": [
+   4.6,
+   12.86,
+   14.84,
+   25.46,
+   34.12,
+   39.95
+  ],
+  "silence": 40.3,
+  "fireRoar": [
+   33.63,
+   37.0,
+   36.06
+  ],
+  "crows": [
+   0.6,
+   5.9,
+   37.3
+  ],
+  "pushes": [
+   38.73,
+   39.45,
+   39.95
+  ],
+  "shovel": [
+   16.02,
+   16.35
+  ],
+  "heartSlow": [
+   44.2,
+   46.6
+  ],
+  "impacts": [
+   [
+    0.43,
+    2
+   ],
+   [
+    3.03,
+    2
+   ],
+   [
+    4.6,
+    3
+   ],
+   [
+    5.8,
+    2
+   ],
+   [
+    7.4,
+    1
+   ],
+   [
+    9.73,
+    2
+   ],
+   [
+    11.82,
+    2
+   ],
+   [
+    12.86,
+    3
+   ],
+   [
+    14.14,
+    2
+   ],
+   [
+    14.84,
+    3
+   ],
+   [
+    16.02,
+    2
+   ],
+   [
+    16.72,
+    3
+   ],
+   [
+    18.2,
+    2
+   ],
+   [
+    19.8,
+    1
+   ],
+   [
+    21.53,
+    2
+   ],
+   [
+    24.27,
+    2
+   ],
+   [
+    25.46,
+    3
+   ],
+   [
+    26.27,
+    1
+   ],
+   [
+    28.62,
+    2
+   ],
+   [
+    31.43,
+    2
+   ],
+   [
+    33.63,
+    2
+   ],
+   [
+    34.12,
+    3
+   ],
+   [
+    36.06,
+    3
+   ],
+   [
+    37.07,
+    2
+   ],
+   [
+    38.73,
+    2
+   ],
+   [
+    39.45,
+    2
+   ],
+   [
+    39.95,
+    3
+   ]
+  ],
+  "transitions": [
+   [
+    3.03,
+    "whip"
+   ],
+   [
+    4.6,
+    "cut"
+   ],
+   [
+    5.8,
+    "whip"
+   ],
+   [
+    7.4,
+    "cut"
+   ],
+   [
+    8.05,
+    "cut"
+   ],
+   [
+    8.7,
+    "cut"
+   ],
+   [
+    9.3,
+    "cut"
+   ],
+   [
+    9.73,
+    "cut"
+   ],
+   [
+    11.82,
+    "cut"
+   ],
+   [
+    14.14,
+    "cut"
+   ],
+   [
+    16.02,
+    "cut"
+   ],
+   [
+    16.79,
+    "black"
+   ],
+   [
+    18.2,
+    "cut"
+   ],
+   [
+    19.8,
+    "cut"
+   ],
+   [
+    20.65,
+    "cut"
+   ],
+   [
+    21.53,
+    "whip"
+   ],
+   [
+    24.27,
+    "cut"
+   ],
+   [
+    26.27,
+    "cut"
+   ],
+   [
+    28.13,
+    "cut"
+   ],
+   [
+    31.43,
+    "cut"
+   ],
+   [
+    33.63,
+    "cut"
+   ],
+   [
+    37.07,
+    "black"
+   ],
+   [
+    38.73,
+    "cut"
+   ],
+   [
+    41.0,
+    "dissolve"
+   ],
+   [
+    46.0,
+    "dissolve"
+   ],
+   [
+    50.43,
+    "dissolve"
+   ],
+   [
+    54.0,
+    "dissolve"
+   ],
+   [
+    57.07,
+    "dissolve"
+   ]
+  ]
+ }
+}

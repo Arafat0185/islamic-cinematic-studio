@@ -9,6 +9,7 @@ import { continueRender, delayRender } from "remotion";
 import "@fontsource/inter/500.css";
 import "@fontsource/inter/600.css";
 import "@fontsource/inter/700.css";
+import "@fontsource/inter/900.css";
 import "@fontsource/cormorant-garamond/600.css";
 import "@fontsource/cormorant-garamond/700.css";
 import "@fontsource/amiri/400.css";
@@ -24,7 +25,7 @@ export const FONT = {
 
 let loaded: Promise<unknown> | null = null;
 const loadAll = () => (loaded ??= Promise.all([
-  document.fonts.load("500 60px Inter"), document.fonts.load("600 60px Inter"), document.fonts.load("700 60px Inter"),
+  document.fonts.load("500 60px Inter"), document.fonts.load("600 60px Inter"), document.fonts.load("700 60px Inter"), document.fonts.load("900 60px Inter"),
   document.fonts.load("600 60px 'Cormorant Garamond'"), document.fonts.load("700 60px 'Cormorant Garamond'"),
   document.fonts.load("400 60px Amiri", "ال"), document.fonts.load("700 60px Amiri", "ال"),
   // the salawat sign (U+FDFA) is drawn from Amiri inside English captions: load the face that has it

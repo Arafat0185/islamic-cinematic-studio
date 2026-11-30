@@ -1,0 +1,52 @@
+# References for video 010 · Live As You Wish
+# Rule: nothing ships until every source is checked and reviewer.approved is true.
+
+video: 010-live-as-you-wish
+sources:
+  - id: quran-66-8
+    type: Quran
+    reference: Surat At-Tahrim 66:8 (the opening of the verse)
+    used_in: part 2 (the recitation, 44.07-62.03 s; a TikTok sound added by the channel owner, NOT in our file); the
+      word-by-word captions; the tag "AT-TAHRIM 66:8"; the end card "Quran 66:8"
+    arabic_recited: "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةً نَّصُوحًا"
+    recited_note: the reciter says "تُوبُوٓا۟ إِلَى ٱللَّهِ" twice; only the words actually recited are captioned (the verse continues
+      "عَسَىٰ رَبُّكُمْ ..." - not recited, not shown)
+    translation: "O you who have believed, repent to Allāh with sincere repentance." (Saheeh International, translation id 20)
+    caption_split: one or two words at a time on the guide's own caption frames; English per word group
+      (O YOU / WHO HAVE / BELIEVED / REPENT / TO ALLĀH / REPENT / TO ALLĀH / WITH REPENTANCE / WITH SINCERE REPENTANCE)
+    source: api.quran.com v4 (verses/by_key/66:8, fields text_uthmani, translations 20); raw response saved in
+      quran/66_8.json
+    link: https://quran.com/66/8
+    checked_on: 2026-11-30
+    checked_by: Claude (text taken verbatim from the API; never typed from memory)
+
+  - id: speaker
+    type: a man's own words at a burial (not Quran, not hadith); NO source tags on screen, as the channel owner asked
+    used_in: part 1 (0-40.3 s, a TikTok sound, NOT in our file); the shouted captions (the channel owner's own text and
+      English, used exactly, in the order and with the repeats actually said)
+    background_checked: >-
+      Two of his phrases echo hadith wording. Recorded here so nobody later puts a hadith tag on them by mistake:
+      (1) "عش ما شئت فإنك ميت" is part of a hadith (Jibril to the Prophet ﷺ: "يا محمد عش ما شئت فإنك ميت، وأحبب من شئت فإنك
+      مفارقه، واعمل ما شئت فإنك مجزي به ..."), al-Tayalisi and al-Bayhaqi (Shu'ab al-Iman) from Jabir; graded hasan by
+      al-Albani (Sahih al-Jami' 4355; it is also listed in al-Silsila al-Sahiha 2185); al-Haythami: "its chain is hasan";
+      al-Hakim: "sahih chain". Link: https://dorar.net/h/KTVvMUaA
+      (2) "القبر روضة من رياض الجنة أو حفرة من حفر النار" is narrated by al-Tirmidhi (2460) from Abu Sa'id al-Khudri; al-Tirmidhi:
+      "gharib"; graded DA'IF (weak) - al-Albani: "da'if jiddan" (Da'if al-Targhib 1944); Darussalam: da'if.
+      Link: https://sunnah.com/tirmidhi:2460 . Because it is weak, it must NEVER be shown as a hadith; here it is only
+      the speaker's own sermon line.
+    checked_on: 2026-11-30
+    checked_by: Claude (web search in Arabic)
+
+  - id: guide
+    type: the TikTok sound (part 1 shouting at a burial + part 2 the recitation)
+    timing: captions on the guide's own caption-change frames (frame differencing), the three "فإنك ميت" split on Whisper's
+      word times; the shout ends 40.3 s; a held tone 40.4-44.0 s (not captioned); the verse 44.07-62.03 s; TikTok's
+      outro from 62.10 s (cut)
+    note: the guide recording (engine/public/audio/guide/death_guide.mp4) is for timing and the preview only, never
+      exported or committed; its pictures (real people's faces) are never used
+
+reviewer:
+  name: Arafat Rouf
+  role: channel owner
+  approved: pending
+  notes: ""
