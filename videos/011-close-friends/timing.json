@@ -1,0 +1,264 @@
+{
+ "fps": 30,
+ "length": 61.333333333333336,
+ "voiceStart": 0.3,
+ "voiceEnd": 57.25,
+ "clipEnd": 57.27,
+ "cardFrom": 57.3,
+ "captions": [
+  {
+   "i": 0,
+   "id": "67a",
+   "verse": 67,
+   "ar": "ٱلْأَخِلَّآءُ",
+   "en": "Close friends,",
+   "keys": [
+    "ٱلْأَخِلَّآءُ"
+   ],
+   "enKeys": [
+    "friends"
+   ],
+   "f0": 8,
+   "f1": 86
+  },
+  {
+   "i": 1,
+   "id": "67b",
+   "verse": 67,
+   "ar": "يَوْمَئِذٍۭ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ",
+   "en": "that Day, will be enemies to each other,",
+   "keys": [
+    "عَدُوٌّ"
+   ],
+   "enKeys": [
+    "enemies"
+   ],
+   "f0": 86,
+   "f1": 205
+  },
+  {
+   "i": 2,
+   "id": "67a",
+   "verse": 67,
+   "ar": "ٱلْأَخِلَّآءُ",
+   "en": "Close friends,",
+   "keys": [
+    "ٱلْأَخِلَّآءُ"
+   ],
+   "enKeys": [
+    "friends"
+   ],
+   "f0": 214,
+   "f1": 277
+  },
+  {
+   "i": 3,
+   "id": "67b",
+   "verse": 67,
+   "ar": "يَوْمَئِذٍۭ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ",
+   "en": "that Day, will be enemies to each other,",
+   "keys": [
+    "عَدُوٌّ"
+   ],
+   "enKeys": [
+    "enemies"
+   ],
+   "f0": 277,
+   "f1": 388
+  },
+  {
+   "i": 4,
+   "id": "67c",
+   "verse": 67,
+   "ar": "إِلَّا ٱلْمُتَّقِينَ",
+   "en": "except for the righteous",
+   "keys": [
+    "ٱلْمُتَّقِينَ"
+   ],
+   "enKeys": [
+    "righteous"
+   ],
+   "f0": 388,
+   "f1": 451
+  },
+  {
+   "i": 5,
+   "id": "68a",
+   "verse": 68,
+   "ar": "يَـٰعِبَادِ لَا خَوْفٌ عَلَيْكُمُ ٱلْيَوْمَ",
+   "en": "[To whom Allāh will say], \"O My servants, no fear will there be concerning you this Day,",
+   "keys": [
+    "خَوْفٌ"
+   ],
+   "enKeys": [
+    "fear"
+   ],
+   "f0": 459,
+   "f1": 563
+  },
+  {
+   "i": 6,
+   "id": "68b",
+   "verse": 68,
+   "ar": "وَلَآ أَنتُمْ تَحْزَنُونَ",
+   "en": "nor will you grieve,",
+   "keys": [
+    "تَحْزَنُونَ"
+   ],
+   "enKeys": [
+    "grieve"
+   ],
+   "f0": 563,
+   "f1": 691
+  },
+  {
+   "i": 7,
+   "id": "69",
+   "verse": 69,
+   "ar": "ٱلَّذِينَ ءَامَنُوا۟ بِـَٔايَـٰتِنَا وَكَانُوا۟ مُسْلِمِينَ",
+   "en": "[You] who believed in Our verses and were Muslims.",
+   "keys": [
+    "مُسْلِمِينَ"
+   ],
+   "enKeys": [
+    "Muslims"
+   ],
+   "f0": 697,
+   "f1": 854
+  },
+  {
+   "i": 8,
+   "id": "70a",
+   "verse": 70,
+   "ar": "ٱدْخُلُوا۟ ٱلْجَنَّةَ",
+   "en": "Enter Paradise,",
+   "keys": [
+    "ٱلْجَنَّةَ"
+   ],
+   "enKeys": [
+    "Paradise"
+   ],
+   "f0": 861,
+   "f1": 916
+  },
+  {
+   "i": 9,
+   "id": "70b",
+   "verse": 70,
+   "ar": "أَنتُمْ وَأَزْوَٰجُكُمْ تُحْبَرُونَ",
+   "en": "you and your kinds, delighted.\"",
+   "keys": [
+    "تُحْبَرُونَ"
+   ],
+   "enKeys": [
+    "delighted"
+   ],
+   "f0": 916,
+   "f1": 1060
+  },
+  {
+   "i": 10,
+   "id": "70a",
+   "verse": 70,
+   "ar": "ٱدْخُلُوا۟ ٱلْجَنَّةَ",
+   "en": "Enter Paradise,",
+   "keys": [
+    "ٱلْجَنَّةَ"
+   ],
+   "enKeys": [
+    "Paradise"
+   ],
+   "f0": 1067,
+   "f1": 1122
+  },
+  {
+   "i": 11,
+   "id": "70b",
+   "verse": 70,
+   "ar": "أَنتُمْ وَأَزْوَٰجُكُمْ تُحْبَرُونَ",
+   "en": "you and your kinds, delighted.\"",
+   "keys": [
+    "تُحْبَرُونَ"
+   ],
+   "enKeys": [
+    "delighted"
+   ],
+   "f0": 1122,
+   "f1": 1259
+  },
+  {
+   "i": 12,
+   "id": "71a",
+   "verse": 71,
+   "ar": "يُطَافُ عَلَيْهِم بِصِحَافٍ مِّن ذَهَبٍ وَأَكْوَابٍ ۖ",
+   "en": "Circulated among them will be plates and vessels of gold.",
+   "keys": [
+    "ذَهَبٍ"
+   ],
+   "enKeys": [
+    "gold"
+   ],
+   "f0": 1267,
+   "f1": 1458
+  },
+  {
+   "i": 13,
+   "id": "71b",
+   "verse": 71,
+   "ar": "وَفِيهَا مَا تَشْتَهِيهِ ٱلْأَنفُسُ وَتَلَذُّ ٱلْأَعْيُنُ ۖ",
+   "en": "And therein is whatever the souls desire and [what] delights the eyes,",
+   "keys": [
+    "تَشْتَهِيهِ"
+   ],
+   "enKeys": [
+    "desire"
+   ],
+   "f0": 1466,
+   "f1": 1625
+  },
+  {
+   "i": 14,
+   "id": "71c",
+   "verse": 71,
+   "ar": "وَأَنتُمْ فِيهَا خَـٰلِدُونَ",
+   "en": "and you will abide therein eternally.",
+   "keys": [
+    "خَـٰلِدُونَ"
+   ],
+   "enKeys": [
+    "eternally"
+   ],
+   "f0": 1630,
+   "f1": 1718
+  }
+ ],
+ "tags": [
+  {
+   "verse": 67,
+   "t0": 0.27,
+   "t1": 3.87
+  },
+  {
+   "verse": 68,
+   "t0": 15.3,
+   "t1": 18.9
+  },
+  {
+   "verse": 69,
+   "t0": 23.23,
+   "t1": 26.83
+  },
+  {
+   "verse": 70,
+   "t0": 28.7,
+   "t1": 32.3
+  },
+  {
+   "verse": 71,
+   "t0": 42.23,
+   "t1": 45.83
+  }
+ ],
+ "tagText": "AZ-ZUKHRUF 43:{v}",
+ "cardText": "Quran 43:67-71"
+}
