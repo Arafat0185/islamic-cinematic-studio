@@ -93,3 +93,11 @@ in TikTok, and its pictures are never used. None of these files is ever committe
 @serverofdeen) is used only for timing and the local check file `The_Lesson_PREVIEW.mp4`: its Arabic talk is a TikTok
 sound the channel owner adds in TikTok, and its pictures are never used. Our sound track is our own sound design (no
 recitation, no music). The guide is never committed (engine/public/audio/ is git-ignored).
+
+## Recitation (video 011, "Close Friends")
+
+`engine/public/audio/guide/friends_guide.mp4` (a TikTok video supplied by the channel owner, 2026-12-01; watermark
+@zreika33) is used only for timing and the local check file `Close_Friends_PREVIEW.mp4`: its recitation of Surat
+Az-Zukhruf 43:67-71 is a TikTok sound the channel owner adds in TikTok, and its pictures are never used. Our sound track
+is our own sound design (no recitation, no music). The Quran text and translation come from api.quran.com (raw replies in
+`videos/011-close-friends/quran/`). The guide is never committed (engine/public/audio/ is git-ignored).

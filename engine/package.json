@@ -59,7 +59,11 @@
     "lesson-timing": ".venv-tts\\Scripts\\python tools/build_lesson_timing.py",
     "lesson-mix": ".venv-tts\\Scripts\\python tools/mix_lesson.py",
     "lesson": "bash tools/render_lesson.sh",
-    "lesson-qa": ".venv-tts\\Scripts\\python tools/qa_lesson.py out/The_Lesson.mp4 out/The_Lesson_PREVIEW.mp4 out/qa_lesson"
+    "lesson-qa": ".venv-tts\\Scripts\\python tools/qa_lesson.py out/The_Lesson.mp4 out/The_Lesson_PREVIEW.mp4 out/qa_lesson",
+    "friends-timing": ".venv-tts\\Scripts\\python tools/build_friends_timing.py",
+    "friends-mix": ".venv-tts\\Scripts\\python tools/mix_friends.py",
+    "friends": "bash tools/render_friends.sh",
+    "friends-qa": ".venv-tts\\Scripts\\python tools/qa_friends.py out/Close_Friends.mp4 out/Close_Friends_PREVIEW.mp4 out/qa_friends"
   },
   "dependencies": {
     "@fontsource/amiri": "5.3.0",

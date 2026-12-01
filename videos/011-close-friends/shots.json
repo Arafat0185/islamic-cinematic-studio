@@ -1,0 +1,214 @@
+{
+ "shots": [
+  {
+   "kind": "roofGlide",
+   "world": "road",
+   "at": 0.0
+  },
+  {
+   "kind": "groupOrbit",
+   "world": "road",
+   "at": 2.87
+  },
+  {
+   "kind": "lampLow",
+   "world": "road",
+   "at": 5.7
+  },
+  {
+   "kind": "turnBacks",
+   "world": "road",
+   "at": 8.4
+  },
+  {
+   "kind": "walkOff",
+   "world": "road",
+   "at": 10.9
+  },
+  {
+   "kind": "handShoulder",
+   "world": "road",
+   "at": 12.93
+  },
+  {
+   "kind": "roadWalk",
+   "world": "road",
+   "at": 15.6
+  },
+  {
+   "kind": "benchWide",
+   "world": "field",
+   "at": 18.3
+  },
+  {
+   "kind": "benchClose",
+   "world": "field",
+   "at": 20.8
+  },
+  {
+   "kind": "masjidRow",
+   "world": "masjid",
+   "at": 23.23
+  },
+  {
+   "kind": "masjidSujud",
+   "world": "masjid",
+   "at": 25.8
+  },
+  {
+   "kind": "doorOut",
+   "world": "sunrise",
+   "at": 28.47
+  },
+  {
+   "kind": "sunTrees",
+   "world": "sunrise",
+   "at": 31.4
+  },
+  {
+   "kind": "craneUp",
+   "world": "sunrise",
+   "at": 34.6
+  },
+  {
+   "kind": "sunWalk",
+   "world": "sunrise",
+   "at": 38.4
+  },
+  {
+   "kind": "snowForest",
+   "world": "snow",
+   "at": 41.97
+  },
+  {
+   "kind": "trainDolly",
+   "world": "snow",
+   "at": 45.0
+  },
+  {
+   "kind": "teaPour",
+   "world": "room",
+   "at": 48.6
+  },
+  {
+   "kind": "teaGather",
+   "world": "room",
+   "at": 51.4
+  },
+  {
+   "kind": "pullBack",
+   "world": "night",
+   "at": 54.17
+  }
+ ],
+ "events": {
+  "transitions": [
+   [
+    2.87,
+    "match"
+   ],
+   [
+    5.7,
+    "dissolve"
+   ],
+   [
+    8.4,
+    "match"
+   ],
+   [
+    10.9,
+    "dissolve"
+   ],
+   [
+    12.93,
+    "dissolve"
+   ],
+   [
+    15.6,
+    "match"
+   ],
+   [
+    18.3,
+    "sky"
+   ],
+   [
+    20.8,
+    "dissolve"
+   ],
+   [
+    23.23,
+    "dissolve"
+   ],
+   [
+    25.8,
+    "match"
+   ],
+   [
+    28.47,
+    "leak"
+   ],
+   [
+    31.4,
+    "leak"
+   ],
+   [
+    34.6,
+    "match"
+   ],
+   [
+    38.4,
+    "dissolve"
+   ],
+   [
+    41.97,
+    "sky"
+   ],
+   [
+    45.0,
+    "dissolve"
+   ],
+   [
+    48.6,
+    "leak"
+   ],
+   [
+    51.4,
+    "match"
+   ],
+   [
+    54.17,
+    "sky"
+   ]
+  ],
+  "laugh": [
+   3.0,
+   8.4
+  ],
+  "turn": [
+   8.9,
+   9.9
+  ],
+  "lampFlicker": [
+   11.7,
+   12.75
+  ],
+  "hand": [
+   14.3,
+   14.9
+  ],
+  "swell": [
+   28.7,
+   35.57
+  ],
+  "trainPass": [
+   45.0,
+   48.6
+  ],
+  "pour": [
+   49.0,
+   51.0
+  ],
+  "qiyamToRuku": 24.55,
+  "sujudRise": 27.45
+ }
+}
