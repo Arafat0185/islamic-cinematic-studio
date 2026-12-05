@@ -1,0 +1,342 @@
+{
+ "shots": [
+  {
+   "kind": "droneOpen",
+   "world": "road",
+   "at": 0.0
+  },
+  {
+   "kind": "backSeat",
+   "world": "road",
+   "at": 2.6
+  },
+  {
+   "kind": "cafeArgue",
+   "world": "cafe",
+   "at": 5.0
+  },
+  {
+   "kind": "hands1",
+   "world": "road",
+   "at": 5.95
+  },
+  {
+   "kind": "phoneCrack",
+   "world": "desk",
+   "at": 6.5
+  },
+  {
+   "kind": "hands2",
+   "world": "road",
+   "at": 7.3
+  },
+  {
+   "kind": "watchBroken",
+   "world": "desk",
+   "at": 7.8
+  },
+  {
+   "kind": "hands3",
+   "world": "road",
+   "at": 8.55
+  },
+  {
+   "kind": "billsStack",
+   "world": "desk",
+   "at": 9.0
+  },
+  {
+   "kind": "handsGrip",
+   "world": "road",
+   "at": 9.75
+  },
+  {
+   "kind": "breathe",
+   "world": "road",
+   "at": 11.0
+  },
+  {
+   "kind": "wipers",
+   "world": "road",
+   "at": 13.1
+  },
+  {
+   "kind": "laybyPull",
+   "world": "layby",
+   "at": 15.24
+  },
+  {
+   "kind": "bonnet",
+   "world": "layby",
+   "at": 17.76
+  },
+  {
+   "kind": "mirror",
+   "world": "road",
+   "at": 20.8
+  },
+  {
+   "kind": "dronePull",
+   "world": "road",
+   "at": 23.14
+  },
+  {
+   "kind": "skyLapse",
+   "world": "tree",
+   "at": 25.92
+  },
+  {
+   "kind": "treeLapse",
+   "world": "tree",
+   "at": 28.9
+  },
+  {
+   "kind": "rainSoft",
+   "world": "road",
+   "at": 32.34
+  },
+  {
+   "kind": "cafeHand",
+   "world": "cafe",
+   "at": 34.9
+  },
+  {
+   "kind": "watchTick",
+   "world": "desk",
+   "at": 36.45
+  },
+  {
+   "kind": "wheelLow",
+   "world": "road",
+   "at": 37.42
+  },
+  {
+   "kind": "emptyRoad",
+   "world": "road",
+   "at": 39.5
+  },
+  {
+   "kind": "dawnDrone",
+   "world": "road",
+   "at": 41.3
+  },
+  {
+   "kind": "goldGlass",
+   "world": "road",
+   "at": 44.0
+  },
+  {
+   "kind": "sunDrops",
+   "world": "road",
+   "at": 46.6
+  },
+  {
+   "kind": "parkMasjid",
+   "world": "masjid",
+   "at": 49.4
+  },
+  {
+   "kind": "feetWalk",
+   "world": "masjid",
+   "at": 52.0
+  },
+  {
+   "kind": "doorway",
+   "world": "masjid",
+   "at": 54.6
+  },
+  {
+   "kind": "craneUp",
+   "world": "masjid",
+   "at": 57.2
+  }
+ ],
+ "events": {
+  "transitions": [
+   [
+    2.6,
+    "rain"
+   ],
+   [
+    5.0,
+    "streak"
+   ],
+   [
+    5.95,
+    "match"
+   ],
+   [
+    6.5,
+    "match"
+   ],
+   [
+    7.3,
+    "match"
+   ],
+   [
+    7.8,
+    "match"
+   ],
+   [
+    8.55,
+    "match"
+   ],
+   [
+    9.0,
+    "match"
+   ],
+   [
+    9.75,
+    "match"
+   ],
+   [
+    11.0,
+    "rain"
+   ],
+   [
+    13.1,
+    "match"
+   ],
+   [
+    15.24,
+    "streak"
+   ],
+   [
+    17.76,
+    "rain"
+   ],
+   [
+    20.8,
+    "match"
+   ],
+   [
+    23.14,
+    "streak"
+   ],
+   [
+    25.92,
+    "rain"
+   ],
+   [
+    28.9,
+    "dissolve"
+   ],
+   [
+    32.34,
+    "dissolve"
+   ],
+   [
+    34.9,
+    "streak"
+   ],
+   [
+    36.45,
+    "match"
+   ],
+   [
+    37.42,
+    "match"
+   ],
+   [
+    39.5,
+    "dissolve"
+   ],
+   [
+    41.3,
+    "streak"
+   ],
+   [
+    44.0,
+    "dissolve"
+   ],
+   [
+    46.6,
+    "match"
+   ],
+   [
+    49.4,
+    "dissolve"
+   ],
+   [
+    52.0,
+    "match"
+   ],
+   [
+    54.6,
+    "dissolve"
+   ],
+   [
+    57.2,
+    "dissolve"
+   ]
+  ],
+  "loosen": [
+   9.9,
+   12.4
+  ],
+  "breath": 11.7,
+  "wipe": [
+   13.3,
+   15.2
+  ],
+  "indicator": [
+   15.24,
+   17.3
+  ],
+  "stop": 17.2,
+  "slow": [
+   37.42,
+   41.3
+  ],
+  "doorOpen": [
+   50.6,
+   51.2
+  ],
+  "stepOut": 51.2,
+  "parked": 50.4,
+  "rain": [
+   [
+    0,
+    1.0
+   ],
+   [
+    32.34,
+    1.0
+   ],
+   [
+    37.4,
+    0.45
+   ],
+   [
+    41.3,
+    0.18
+   ],
+   [
+    44.0,
+    0.0
+   ]
+  ],
+  "dawn": [
+   [
+    0,
+    0.0
+   ],
+   [
+    37.42,
+    0.0
+   ],
+   [
+    41.3,
+    0.18
+   ],
+   [
+    44.0,
+    0.55
+   ],
+   [
+    49.4,
+    1.0
+   ]
+  ]
+ }
+}
