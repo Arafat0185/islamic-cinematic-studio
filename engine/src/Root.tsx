@@ -10,6 +10,7 @@ import { Hold, HoldSamples, HOLD_FRAMES, HOLD_FPS } from "./scenes/hold/Hold";
 import { Lesson, LessonSamples, LESSON_FRAMES, LESSON_FPS } from "./scenes/lesson/Lesson";
 import { Friends, FriendsSamples, FRIENDS_FRAMES, FRIENDS_FPS } from "./scenes/friends/Friends";
 import { Peace, PeaceSamples, PEACE_FRAMES, PEACE_FPS } from "./scenes/peace/Peace";
+import { Strangers, StrangersSamples, STRANGERS_FRAMES, STRANGERS_FPS } from "./scenes/strangers/Strangers";
 import { Sirat, SiratSamples, SIRAT_FRAMES, SIRAT_FPS } from "./scenes/sirat/Sirat";
 import { Rest, RestSamples, REST_FRAMES, REST_FPS } from "./scenes/rest/Rest";
 import { TravellerMotionTest, MOTION_FRAMES, MOTION_FPS } from "./scenes/motion-test/TravellerMotionTest";
@@ -63,6 +64,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CloseFriendsSamples" component={FriendsSamples} durationInFrames={FRIENDS_FRAMES} fps={FRIENDS_FPS} width={1080} height={1920} />
     <Composition id="LeaveItToTime" component={Peace} durationInFrames={PEACE_FRAMES} fps={PEACE_FPS} width={1080} height={1920} />
     <Composition id="LeaveItToTimeSamples" component={PeaceSamples} durationInFrames={PEACE_FRAMES} fps={PEACE_FPS} width={1080} height={1920} />
+    <Composition id="TheStrangers" component={Strangers} durationInFrames={STRANGERS_FRAMES} fps={STRANGERS_FPS} width={1080} height={1920} />
+    <Composition id="TheStrangersSamples" component={StrangersSamples} durationInFrames={STRANGERS_FRAMES} fps={STRANGERS_FPS} width={1080} height={1920} />
     <Composition id="TheFirstQuestionQuran" component={Quran001} durationInFrames={QURAN001_FRAMES} fps={QURAN001_FPS} width={1080} height={1920} />
     {/* preview only: chosen frames of the Quran version, one per output frame (props {"samples": [frame, ...]}); as long as
         the video (Remotion clamps the frame to the composition's length), render it with --frames=0-<n-1> */}

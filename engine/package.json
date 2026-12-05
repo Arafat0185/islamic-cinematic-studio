@@ -67,7 +67,11 @@
     "peace-timing": ".venv-tts\\Scripts\\python tools/build_peace_timing.py",
     "peace-mix": ".venv-tts\\Scripts\\python tools/mix_peace.py",
     "peace": "bash tools/render_peace.sh",
-    "peace-qa": ".venv-tts\\Scripts\\python tools/qa_peace.py out/Leave_It_To_Time.mp4 out/Leave_It_To_Time_PREVIEW.mp4 out/qa_peace"
+    "peace-qa": ".venv-tts\\Scripts\\python tools/qa_peace.py out/Leave_It_To_Time.mp4 out/Leave_It_To_Time_PREVIEW.mp4 out/qa_peace",
+    "strangers-timing": ".venv-tts\\Scripts\\python tools/build_strangers_timing.py",
+    "strangers-mix": ".venv-tts\\Scripts\\python tools/mix_strangers.py",
+    "strangers": "bash tools/render_strangers.sh",
+    "strangers-qa": ".venv-tts\\Scripts\\python tools/qa_strangers.py out/The_Strangers.mp4 out/The_Strangers_PREVIEW.mp4 out/qa_strangers"
   },
   "dependencies": {
     "@fontsource/amiri": "5.3.0",

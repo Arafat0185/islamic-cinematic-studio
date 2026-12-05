@@ -109,6 +109,7 @@ The hardest problems and how they were solved are written up in **[docs/ENGINEER
 | 007 | **The Lesson**: what a young man learned on his sickbed; every worldly thing crumbles to sand | A talk (no scripture quoted) | 1:10 | [▶ clip](docs/showcase/007-the-lesson.mp4) | 🎬 Final cut |
 | 011 | **Close Friends**: friends who part ways, and friends who walk together to the masjid and beyond | Surat Az-Zukhruf 43:67–71 | 1:01 | [▶ clip](docs/showcase/011-close-friends.mp4) | 🎬 Final cut |
 | 012 | **Leave It To Time**: a night drive home in the rain, letting go of what can't be fixed, dawn at a small masjid | Surat Ash-Sharh 94:5–8 | 1:02 | [▶ clip](docs/showcase/012-leave-it-to-time.mp4) | 🎬 Final cut |
+| 013 | **The Strangers**: a full POV film - the Traveller's own eyes through a moonlit forest, a campfire, his home, the row in the masjid, then dawn | Hadith: Sahih Muslim 145 · Surat Al-Mutaffifin 83:29–36 | 1:30 | [▶ clip](docs/showcase/013-strangers.mp4) | 🎬 Final cut |
 
 <table>
 <tr><td align="center"><b>001 · The First Question</b><br/><img src="docs/showcase/001-the-first-question_sheet.jpg" alt="Contact sheet: The First Question" /></td></tr>
@@ -120,6 +121,7 @@ The hardest problems and how they were solved are written up in **[docs/ENGINEER
 <tr><td align="center"><b>007 · The Lesson</b><br/><img src="docs/showcase/007-the-lesson_sheet.jpg" alt="Contact sheet: The Lesson" /></td></tr>
 <tr><td align="center"><b>011 · Close Friends</b><br/><img src="docs/showcase/011-close-friends_sheet.jpg" alt="Contact sheet: Close Friends" /></td></tr>
 <tr><td align="center"><b>012 · Leave It To Time</b><br/><img src="docs/showcase/012-leave-it-to-time_sheet.jpg" alt="Contact sheet: Leave It To Time" /></td></tr>
+<tr><td align="center"><b>013 · The Strangers</b><br/><img src="docs/showcase/013-strangers_sheet.jpg" alt="Contact sheet: The Strangers" /></td></tr>
 </table>
 
 <sub>Showcase clips are silent: recitations and narration are third-party audio and are never committed.</sub>
