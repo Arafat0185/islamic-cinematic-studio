@@ -112,3 +112,16 @@ The recitation of Surat Ash-Sharh 94:5-8 in our sound track is by Sheikh Yasser 
 (https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/, files 094005.mp3 to 094008.mp3), joined with natural gaps by
 `engine/tools/mix_peace.py`. The audio files are downloaded locally and never committed. The Quran text and translation
 come from api.quran.com (raw replies in `videos/012-leave-it-to-time/quran/`).
+
+## Voice clip, hadith and recitation (video 013, "The Strangers")
+
+`engine/public/audio/guide/strangers_guide.mp4` (a TikTok video supplied by the channel owner, 2026-12-05) is used only
+for timing and the local check file `The_Strangers_PREVIEW.mp4`: its voice clip (0-32.7 s) is a TikTok sound the channel
+owner adds in TikTok, and its pictures are never used. The guide is never committed.
+
+The recitation of Surat Al-Mutaffifin 83:29-36 in our sound track is by Sheikh Yasser Al-Dossari, cut as ONE continuous
+section from his full recording of the surah on mp3quran.net (https://cdn.mp3quran.net/audio/yasser-dosari/r1/083.mp3,
+141.64 s to the end, 195.30 s) by `engine/tools/mix_strangers.py`. The audio file is downloaded locally and never
+committed. The Quran text and translation come from api.quran.com (raw replies in `videos/013-strangers/quran/`). The
+hadith reference (Sahih Muslim 145) was checked against the fawazahmed0/hadith-api data on jsDelivr (raw entries in
+`videos/013-strangers/hadith/`).

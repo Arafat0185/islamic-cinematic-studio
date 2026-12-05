@@ -1,0 +1,76 @@
+# References for video 013 · The Strangers
+# Rule: nothing ships until every source is checked and reviewer.approved is true.
+
+video: 013-strangers
+sources:
+  - id: voice-clip
+    type: a spoken reflection in Arabic (the speaker's words; not Quran)
+    used_in: 0-32.68 s (a TikTok sound added by the channel owner, NOT in our file); the 15 voice captions
+    text: the channel owner's own English lines from the brief, used as given and timed to the speech (Whisper "small"
+      word times and the loudness of the guide)
+    note: >-
+      the brief calls it an English voice clip; the guide's voice speaks Arabic, and the captions are the brief's English
+      translation. The speech runs 0.24-32.62 s and its last sentence ("... wa tooba lahum fil-akhirah") is complete;
+      the clip is cut at 32.68 s, before TikTok's outro (32.72 s). The lines after the hadith ("they are patient in the
+      face of harm from offenders ... the true people of Allah", "glad tidings for them in this world and the hereafter")
+      are the speaker's own description of the strangers, not part of the hadith
+    attribution: speaker not named in the guide; verify before release
+    status: verify
+
+  - id: hadith-muslim-145
+    type: hadith
+    reference: Sahih Muslim 145 (Book of Faith); in-book reference Book 1, Hadith 279 (Abu Huraira)
+    grade: sahih (in Sahih Muslim)
+    grader: Imam Muslim
+    used_in: the caption "Glad tidings to the Strangers" (19.32-20.72 s) with the tag "SAHIH MUSLIM 145"; the end card
+    arabic: "بَدَأَ الإِسْلاَمُ غَرِيبًا وَسَيَعُودُ كَمَا بَدَأَ غَرِيبًا فَطُوبَى لِلْغُرَبَاءِ"
+    translation: >-
+      "Islam initiated as something strange, and it would revert to its (old position) of being strange. so good
+      tidings for the stranger" (the English of the dataset below, verbatim; the caption is the brief's wording of the
+      speaker's quote, "Glad tidings to the Strangers")
+    source: fawazahmed0/hadith-api on jsDelivr (editions eng-muslim and ara-muslim, section 1, arabicnumber 145); raw
+      entries saved in hadith/eng-muslim-145.json and hadith/ara-muslim-145.json
+    link: https://sunnah.com/muslim:145
+    checked_on: 2026-12-05
+    checked_by: Claude (sunnah.com refused automated access; the same hadith checked in the dataset above). Please open
+      the sunnah.com link once to confirm before release
+    status: verify
+
+  - id: quran-83-29-36
+    type: Quran
+    reference: Surat Al-Mutaffifin 83:29-36
+    used_in: the recitation (33.50-87.16 s, in our file); the captions (Arabic + English); the verse tags
+      "AL-MUTAFFIFIN 83:29" ... "83:36"; the end card "Quran 83:29-36"
+    recitation: >-
+      Sheikh Yasser Al-Dossari, mp3quran.net (reciter 92, Rewayat Hafs A'n Assem, Murattal),
+      https://cdn.mp3quran.net/audio/yasser-dosari/r1/083.mp3: ONE continuous cut from 141.64 s (the breath before
+      83:29) to the end of the recording (195.30 s, the breath after 83:36), 0.12 s fade in, fade out from 194.40 s
+    translation: >-
+      Saheeh International (translation id 20), verbatim: 29 "Indeed, those who committed crimes used to laugh at those
+      who believed." / 30 "And when they passed by them, they would exchange derisive glances." / 31 "And when they
+      returned to their people, they would return jesting." / 32 "And when they saw them, they would say, "Indeed, those
+      are truly lost."" / 33 "But they had not been sent as guardians over them." / 34 "So Today those who believed are
+      laughing at the disbelievers," / 35 "On adorned couches, observing." / 36 "Have the disbelievers [not] been
+      rewarded [this Day] for what they used to do?"
+    caption_split: whole words of text_uthmani and the matching runs of the translation (83:29, 31, 32 and 34 in two
+      phrases each); build_strangers_timing.py checks that the pieces join back into each verse exactly
+    source: api.quran.com v4 (verses/by_key/83:29 ... 83:36, fields text_uthmani, translations 20); raw responses saved
+      in quran/83_29.json ... quran/83_36.json
+    link: https://quran.com/83/29-36
+    checked_on: 2026-12-05
+    checked_by: Claude (text taken verbatim from the API; never typed from memory)
+
+  - id: guide
+    type: the TikTok video (the voice clip)
+    timing: the voice from 0.24 s, the last word ending 32.62 s, the clip cut at 32.68 s, TikTok's outro from 32.72 s
+    note: the guide recording (engine/public/audio/guide/strangers_guide.mp4) is for timing and the preview only, never
+      exported or committed; its pictures are never used
+
+content_notes:
+  - a full POV film; other people are faceless men only, seen from behind or in profile, never facing the camera
+  - the chat messages on his phone are invented and generic (no names)
+  - no music; sound design + the recitation only
+  - nothing depicts Allah, any prophet, angel or Jannah ("on adorned couches" is shown only as a sunrise)
+
+reviewer:
+  approved: pending

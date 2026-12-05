@@ -1,0 +1,487 @@
+{
+ "fps": 30,
+ "length": 89.5,
+ "speechEnd": 32.62,
+ "clipEnd": 32.68,
+ "rec": {
+  "at": 33.5,
+  "dur": 53.66,
+  "url": "https://cdn.mp3quran.net/audio/yasser-dosari/r1/083.mp3",
+  "in": 141.64,
+  "out": 195.3,
+  "fadeIn": 0.12,
+  "fadeOutFrom": 194.4
+ },
+ "verseStarts": {
+  "29": 33.71,
+  "30": 41.66,
+  "31": 45.46,
+  "32": 53.41,
+  "33": 63.91,
+  "34": 69.71,
+  "35": 76.21,
+  "36": 80.81
+ },
+ "recEnd": 86.16,
+ "cardFrom": 86.4,
+ "captions": [
+  {
+   "i": 0,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "If a young man or woman becomes religious,",
+   "keys": [],
+   "enKeys": [
+    "religious"
+   ],
+   "f0": 7,
+   "f1": 75,
+   "tag": null
+  },
+  {
+   "i": 1,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "then they become strangers among old friends,",
+   "keys": [],
+   "enKeys": [
+    "strangers"
+   ],
+   "f0": 75,
+   "f1": 181,
+   "tag": null
+  },
+  {
+   "i": 2,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "even in their own homes",
+   "keys": [],
+   "enKeys": [
+    "homes"
+   ],
+   "f0": 181,
+   "f1": 247,
+   "tag": null
+  },
+  {
+   "i": 3,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "and within their families.",
+   "keys": [],
+   "enKeys": [
+    "families"
+   ],
+   "f0": 247,
+   "f1": 299,
+   "tag": null
+  },
+  {
+   "i": 4,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "Ridiculed,",
+   "keys": [],
+   "enKeys": [
+    "Ridiculed"
+   ],
+   "f0": 299,
+   "f1": 340,
+   "tag": null
+  },
+  {
+   "i": 5,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "Slandered,",
+   "keys": [],
+   "enKeys": [
+    "Slandered"
+   ],
+   "f0": 340,
+   "f1": 379,
+   "tag": null
+  },
+  {
+   "i": 6,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "And mocked,",
+   "keys": [],
+   "enKeys": [
+    "mocked"
+   ],
+   "f0": 379,
+   "f1": 427,
+   "tag": null
+  },
+  {
+   "i": 7,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "but it does not harm them,",
+   "keys": [],
+   "enKeys": [
+    "not",
+    "harm"
+   ],
+   "f0": 427,
+   "f1": 484,
+   "tag": null
+  },
+  {
+   "i": 8,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "for verily the Prophet ﷺ said:",
+   "keys": [],
+   "enKeys": [
+    "Prophet"
+   ],
+   "f0": 484,
+   "f1": 580,
+   "tag": null
+  },
+  {
+   "i": 9,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "“Glad tidings to the Strangers”",
+   "keys": [],
+   "enKeys": [
+    "Glad",
+    "tidings",
+    "Strangers"
+   ],
+   "f0": 580,
+   "f1": 622,
+   "tag": "SAHIH MUSLIM 145"
+  },
+  {
+   "i": 10,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "they are patient in the face of harm from offenders,",
+   "keys": [],
+   "enKeys": [
+    "patient"
+   ],
+   "f0": 622,
+   "f1": 700,
+   "tag": null
+  },
+  {
+   "i": 11,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "they are the most severe in Strangeness,",
+   "keys": [],
+   "enKeys": [
+    "Strangeness"
+   ],
+   "f0": 700,
+   "f1": 766,
+   "tag": null
+  },
+  {
+   "i": 12,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "and they are the true people of Allāh.",
+   "keys": [],
+   "enKeys": [
+    "Allāh"
+   ],
+   "f0": 766,
+   "f1": 873,
+   "tag": null
+  },
+  {
+   "i": 13,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "So glad tidings for them in this world",
+   "keys": [],
+   "enKeys": [
+    "glad",
+    "tidings"
+   ],
+   "f0": 873,
+   "f1": 933,
+   "tag": null
+  },
+  {
+   "i": 14,
+   "part": "voice",
+   "verse": 0,
+   "ar": "",
+   "en": "and glad tidings for them in the hereafter.",
+   "keys": [],
+   "enKeys": [
+    "hereafter"
+   ],
+   "f0": 933,
+   "f1": 986,
+   "tag": null
+  },
+  {
+   "i": 15,
+   "part": "quran",
+   "verse": 29,
+   "ar": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟",
+   "en": "Indeed, those who committed crimes",
+   "keys": [
+    "أَجْرَمُوا۟"
+   ],
+   "enKeys": [
+    "crimes"
+   ],
+   "f0": 1010,
+   "f1": 1096,
+   "tag": null
+  },
+  {
+   "i": 16,
+   "part": "quran",
+   "verse": 29,
+   "ar": "كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ",
+   "en": "used to laugh at those who believed.",
+   "keys": [
+    "يَضْحَكُونَ"
+   ],
+   "enKeys": [
+    "laugh",
+    "believed"
+   ],
+   "f0": 1096,
+   "f1": 1247,
+   "tag": null
+  },
+  {
+   "i": 17,
+   "part": "quran",
+   "verse": 30,
+   "ar": "وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ",
+   "en": "And when they passed by them, they would exchange derisive glances.",
+   "keys": [
+    "يَتَغَامَزُونَ"
+   ],
+   "enKeys": [
+    "derisive",
+    "glances"
+   ],
+   "f0": 1248,
+   "f1": 1361,
+   "tag": null
+  },
+  {
+   "i": 18,
+   "part": "quran",
+   "verse": 31,
+   "ar": "وَإِذَا ٱنقَلَبُوٓا۟ إِلَىٰٓ أَهْلِهِمُ",
+   "en": "And when they returned to their people,",
+   "keys": [
+    "ٱنقَلَبُوٓا۟"
+   ],
+   "enKeys": [
+    "returned"
+   ],
+   "f0": 1362,
+   "f1": 1517,
+   "tag": null
+  },
+  {
+   "i": 19,
+   "part": "quran",
+   "verse": 31,
+   "ar": "ٱنقَلَبُوا۟ فَكِهِينَ",
+   "en": "they would return jesting.",
+   "keys": [
+    "فَكِهِينَ"
+   ],
+   "enKeys": [
+    "jesting"
+   ],
+   "f0": 1517,
+   "f1": 1599,
+   "tag": null
+  },
+  {
+   "i": 20,
+   "part": "quran",
+   "verse": 32,
+   "ar": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟",
+   "en": "And when they saw them, they would say,",
+   "keys": [
+    "رَأَوْهُمْ"
+   ],
+   "enKeys": [
+    "saw"
+   ],
+   "f0": 1601,
+   "f1": 1693,
+   "tag": null
+  },
+  {
+   "i": 21,
+   "part": "quran",
+   "verse": 32,
+   "ar": "إِنَّ هَـٰٓؤُلَآءِ لَضَآلُّونَ",
+   "en": "\"Indeed, those are truly lost.\"",
+   "keys": [
+    "لَضَآلُّونَ"
+   ],
+   "enKeys": [
+    "lost"
+   ],
+   "f0": 1693,
+   "f1": 1914,
+   "tag": null
+  },
+  {
+   "i": 22,
+   "part": "quran",
+   "verse": 33,
+   "ar": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَـٰفِظِينَ",
+   "en": "But they had not been sent as guardians over them.",
+   "keys": [
+    "حَـٰفِظِينَ"
+   ],
+   "enKeys": [
+    "guardians"
+   ],
+   "f0": 1916,
+   "f1": 2088,
+   "tag": null
+  },
+  {
+   "i": 23,
+   "part": "quran",
+   "verse": 34,
+   "ar": "فَٱلْيَوْمَ ٱلَّذِينَ ءَامَنُوا۟",
+   "en": "So Today those who believed",
+   "keys": [
+    "ءَامَنُوا۟"
+   ],
+   "enKeys": [
+    "believed"
+   ],
+   "f0": 2090,
+   "f1": 2172,
+   "tag": null
+  },
+  {
+   "i": 24,
+   "part": "quran",
+   "verse": 34,
+   "ar": "مِنَ ٱلْكُفَّارِ يَضْحَكُونَ",
+   "en": "are laughing at the disbelievers,",
+   "keys": [
+    "يَضْحَكُونَ"
+   ],
+   "enKeys": [
+    "laughing"
+   ],
+   "f0": 2172,
+   "f1": 2283,
+   "tag": null
+  },
+  {
+   "i": 25,
+   "part": "quran",
+   "verse": 35,
+   "ar": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+   "en": "On adorned couches, observing.",
+   "keys": [
+    "يَنظُرُونَ"
+   ],
+   "enKeys": [
+    "adorned",
+    "couches",
+    "observing"
+   ],
+   "f0": 2285,
+   "f1": 2421,
+   "tag": null
+  },
+  {
+   "i": 26,
+   "part": "quran",
+   "verse": 36,
+   "ar": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
+   "en": "Have the disbelievers [not] been rewarded [this Day] for what they used to do?",
+   "keys": [
+    "ثُوِّبَ"
+   ],
+   "enKeys": [
+    "rewarded"
+   ],
+   "f0": 2423,
+   "f1": 2595,
+   "tag": null
+  }
+ ],
+ "tags": [
+  {
+   "verse": 29,
+   "t0": 33.67,
+   "t1": 36.27
+  },
+  {
+   "verse": 30,
+   "t0": 41.6,
+   "t1": 44.2
+  },
+  {
+   "verse": 31,
+   "t0": 45.4,
+   "t1": 48.0
+  },
+  {
+   "verse": 32,
+   "t0": 53.37,
+   "t1": 55.97
+  },
+  {
+   "verse": 33,
+   "t0": 63.87,
+   "t1": 66.47
+  },
+  {
+   "verse": 34,
+   "t0": 69.67,
+   "t1": 72.27
+  },
+  {
+   "verse": 35,
+   "t0": 76.17,
+   "t1": 78.77
+  },
+  {
+   "verse": 36,
+   "t0": 80.77,
+   "t1": 83.37
+  }
+ ],
+ "tagText": "AL-MUTAFFIFIN 83:{v}",
+ "cardLines": [
+  "Hadith: Sahih Muslim 145",
+  "Quran 83:29-36",
+  "Recitation: Sheikh Yasser Al-Dossari"
+ ]
+}

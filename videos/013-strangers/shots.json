@@ -1,0 +1,328 @@
+{
+ "shots": [
+  {
+   "kind": "mushaf",
+   "world": "forest",
+   "at": 0.0
+  },
+  {
+   "kind": "campfire",
+   "world": "camp",
+   "at": 2.5
+  },
+  {
+   "kind": "homeDoor",
+   "world": "home",
+   "at": 6.04
+  },
+  {
+   "kind": "homeTV",
+   "world": "home",
+   "at": 8.22
+  },
+  {
+   "kind": "ridicule",
+   "world": "camp",
+   "at": 9.98
+  },
+  {
+   "kind": "phone",
+   "world": "home",
+   "at": 11.34
+  },
+  {
+   "kind": "street",
+   "world": "road",
+   "at": 12.64
+  },
+  {
+   "kind": "steadyForest",
+   "world": "forest",
+   "at": 14.24
+  },
+  {
+   "kind": "masjidGlimpse",
+   "world": "forest",
+   "at": 16.12
+  },
+  {
+   "kind": "windRain",
+   "world": "forest",
+   "at": 20.72
+  },
+  {
+   "kind": "emptyPath",
+   "world": "forest",
+   "at": 23.34
+  },
+  {
+   "kind": "enterMasjid",
+   "world": "masjidIn",
+   "at": 25.52
+  },
+  {
+   "kind": "takbir",
+   "world": "masjidIn",
+   "at": 29.1
+  },
+  {
+   "kind": "masjidExit",
+   "world": "forest",
+   "at": 33.5
+  },
+  {
+   "kind": "goldForest",
+   "world": "forest",
+   "at": 37.6
+  },
+  {
+   "kind": "birds",
+   "world": "forest",
+   "at": 41.66
+  },
+  {
+   "kind": "emptyCamp",
+   "world": "camp",
+   "at": 45.46
+  },
+  {
+   "kind": "campLeave",
+   "world": "camp",
+   "at": 49.6
+  },
+  {
+   "kind": "quietStreet",
+   "world": "road",
+   "at": 53.41
+  },
+  {
+   "kind": "forestReturn",
+   "world": "forest",
+   "at": 58.6
+  },
+  {
+   "kind": "treeTouch",
+   "world": "forest",
+   "at": 63.91
+  },
+  {
+   "kind": "meadow",
+   "world": "forest",
+   "at": 69.71
+  },
+  {
+   "kind": "sunPath",
+   "world": "forest",
+   "at": 73.0
+  },
+  {
+   "kind": "tiltUp",
+   "world": "forest",
+   "at": 76.21
+  }
+ ],
+ "events": {
+  "transitions": [
+   [
+    2.5,
+    "dissolve"
+   ],
+   [
+    6.04,
+    "dissolve"
+   ],
+   [
+    8.22,
+    "cut"
+   ],
+   [
+    9.98,
+    "dissolve"
+   ],
+   [
+    11.34,
+    "dissolve"
+   ],
+   [
+    12.64,
+    "dissolve"
+   ],
+   [
+    14.24,
+    "dissolve"
+   ],
+   [
+    16.12,
+    "mist"
+   ],
+   [
+    20.72,
+    "dissolve"
+   ],
+   [
+    23.34,
+    "mist"
+   ],
+   [
+    25.52,
+    "dissolve"
+   ],
+   [
+    29.1,
+    "cut"
+   ],
+   [
+    33.5,
+    "flare"
+   ],
+   [
+    37.6,
+    "mist"
+   ],
+   [
+    41.66,
+    "mist"
+   ],
+   [
+    45.46,
+    "dissolve"
+   ],
+   [
+    49.6,
+    "mist"
+   ],
+   [
+    53.41,
+    "dissolve"
+   ],
+   [
+    58.6,
+    "dissolve"
+   ],
+   [
+    63.91,
+    "mist"
+   ],
+   [
+    69.71,
+    "mist"
+   ],
+   [
+    73.0,
+    "mist"
+   ],
+   [
+    76.21,
+    "mist"
+   ]
+  ],
+  "closeBook": [
+   1.45,
+   2.0
+  ],
+  "turnBacks": [
+   4.0,
+   4.7
+  ],
+  "pushDoor": [
+   6.35,
+   7.2
+  ],
+  "point": [
+   10.15,
+   11.2
+  ],
+  "buzz": [
+   11.45,
+   11.85,
+   12.15
+  ],
+  "faceDown": [
+   12.3,
+   12.62
+  ],
+  "takbir": [
+   29.35,
+   30.2
+  ],
+  "touch": [
+   65.4,
+   68.6
+  ],
+  "birdsUp": 42.3,
+  "rain": [
+   [
+    0,
+    0.0
+   ],
+   [
+    20.72,
+    0.0
+   ],
+   [
+    22.4,
+    0.55
+   ],
+   [
+    25.5,
+    0.8
+   ],
+   [
+    33.5,
+    0.0
+   ]
+  ],
+  "wind": [
+   [
+    0,
+    0.3
+   ],
+   [
+    20.4,
+    0.3
+   ],
+   [
+    21.4,
+    1.0
+   ],
+   [
+    23.6,
+    0.8
+   ],
+   [
+    25.5,
+    0.5
+   ],
+   [
+    33.5,
+    0.15
+   ]
+  ],
+  "dawn": [
+   [
+    0,
+    0.0
+   ],
+   [
+    33.4,
+    0.0
+   ],
+   [
+    33.5,
+    0.38
+   ],
+   [
+    45.0,
+    0.6
+   ],
+   [
+    63.0,
+    0.85
+   ],
+   [
+    80.0,
+    1.0
+   ]
+  ]
+ }
+}
