@@ -101,3 +101,14 @@ recitation, no music). The guide is never committed (engine/public/audio/ is git
 Az-Zukhruf 43:67-71 is a TikTok sound the channel owner adds in TikTok, and its pictures are never used. Our sound track
 is our own sound design (no recitation, no music). The Quran text and translation come from api.quran.com (raw replies in
 `videos/011-close-friends/quran/`). The guide is never committed (engine/public/audio/ is git-ignored).
+
+## Voice clip and recitation (video 012, "Leave It To Time")
+
+`engine/public/audio/guide/peace_guide.mp4` (a TikTok video supplied by the channel owner, 2026-12-05) is used only for
+timing and the local check file `Leave_It_To_Time_PREVIEW.mp4`: its Arabic voice clip (0-40.8 s) is a TikTok sound the
+channel owner adds in TikTok, and its pictures are never used. The guide is never committed.
+
+The recitation of Surat Ash-Sharh 94:5-8 in our sound track is by Sheikh Yasser Al-Dossari, from EveryAyah.com
+(https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/, files 094005.mp3 to 094008.mp3), joined with natural gaps by
+`engine/tools/mix_peace.py`. The audio files are downloaded locally and never committed. The Quran text and translation
+come from api.quran.com (raw replies in `videos/012-leave-it-to-time/quran/`).

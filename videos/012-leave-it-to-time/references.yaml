@@ -1,0 +1,49 @@
+# References for video 012 · Leave It To Time
+# Rule: nothing ships until every source is checked and reviewer.approved is true.
+
+video: 012-leave-it-to-time
+sources:
+  - id: voice-clip
+    type: a spoken reflection in Arabic (not Quran, not hadith)
+    used_in: 0-40.80 s (a TikTok sound added by the channel owner, NOT in our file); the 15 voice captions
+    text: the channel owner's own Arabic and English lines from the brief, used as given and timed to the speech
+      (Whisper "small" word times on the guide)
+    note: >-
+      the speaker says "مية مرة" ("a hundred times"); the brief's Arabic line reads "مرة ومرة" and its English says
+      "a hundred times"; the brief's text is used as given. The clip's last sentence ("... ولا صلح", 37.42-40.46 s) is
+      complete; the clip is cut at 40.80 s, before TikTok's outro chime (41.03 s)
+    attribution: speaker not named in the guide; verify before release
+    status: verify
+
+  - id: quran-94-5-8
+    type: Quran
+    reference: Surat Ash-Sharh 94:5-8
+    used_in: the recitation (41.30-58.00 s, in our file); the captions (Arabic + English); the verse tags
+      "ASH-SHARH 94:5" ... "94:8"; the end card "Quran 94:5-8"
+    recitation: Sheikh Yasser Al-Dossari, EveryAyah.com Yasser_Ad-Dussary_128kbps, 094005.mp3-094008.mp3 (joined with
+      gaps of 1.0, 1.2 and 1.1 s; 94:7 captioned in two phrases at the reciter's pause)
+    translation: >-
+      Saheeh International (translation id 20), verbatim: 5 "For indeed, with hardship [will be] ease [i.e., relief]."
+      / 6 "Indeed, with hardship [will be] ease." / 7 "So when you have finished [your duties], then stand up [for
+      worship]." / 8 "And to your Lord direct [your] longing."
+    caption_split: whole words of text_uthmani and the matching runs of the translation; build_peace_timing.py checks that
+      the pieces join back into each verse exactly
+    source: api.quran.com v4 (verses/by_key/94:5 ... 94:8, fields text_uthmani, translations 20); raw responses saved in
+      quran/94_5.json ... quran/94_8.json
+    link: https://quran.com/94/5-8
+    checked_on: 2026-12-05
+    checked_by: Claude (text taken verbatim from the API; never typed from memory)
+
+  - id: guide
+    type: the TikTok video (the voice clip)
+    timing: the voice from 0.00 s, the last word ending 40.46 s, the clip cut at 40.80 s, TikTok's outro chime from 41.03 s
+    note: the guide recording (engine/public/audio/guide/peace_guide.mp4) is for timing and the preview only, never
+      exported or committed; its pictures are never used
+
+content_notes:
+  - faceless characters only, men only; the Traveller as designed
+  - no music; sound design + the recitation only
+  - nothing depicts Allah, any prophet or angel
+
+reviewer:
+  approved: pending

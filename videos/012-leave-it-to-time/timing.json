@@ -1,0 +1,367 @@
+{
+ "fps": 30,
+ "length": 62.0,
+ "speechEnd": 40.46,
+ "clipEnd": 40.8,
+ "rec": [
+  {
+   "file": "094005",
+   "at": 41.3,
+   "dur": 3.24
+  },
+  {
+   "file": "094006",
+   "at": 45.54,
+   "dur": 3.6
+  },
+  {
+   "file": "094007",
+   "at": 50.34,
+   "dur": 3.53
+  },
+  {
+   "file": "094008",
+   "at": 54.97,
+   "dur": 3.03
+  }
+ ],
+ "recEnd": 58.0,
+ "cardFrom": 58.4,
+ "captions": [
+  {
+   "i": 0,
+   "part": "voice",
+   "verse": 0,
+   "ar": "أنا أعتقد أن الإنسان",
+   "en": "I believe a person",
+   "keys": [
+    "الإنسان"
+   ],
+   "enKeys": [
+    "person"
+   ],
+   "f0": 2,
+   "f1": 57
+  },
+  {
+   "i": 1,
+   "part": "voice",
+   "verse": 0,
+   "ar": "يصير أكثر هدوءًا في حياته",
+   "en": "finds more peace in life",
+   "keys": [
+    "هدوءًا"
+   ],
+   "enKeys": [
+    "peace"
+   ],
+   "f0": 57,
+   "f1": 155
+  },
+  {
+   "i": 2,
+   "part": "voice",
+   "verse": 0,
+   "ar": "إذا عرف أنه ما يقدر يصلح كل شيء",
+   "en": "when they realise they can't fix everything.",
+   "keys": [
+    "يصلح"
+   ],
+   "enKeys": [
+    "fix",
+    "everything"
+   ],
+   "f0": 155,
+   "f1": 272
+  },
+  {
+   "i": 3,
+   "part": "voice",
+   "verse": 0,
+   "ar": "لأنه إذا وصل لهذه القناعة",
+   "en": "Because once they come to this realisation,",
+   "keys": [
+    "القناعة"
+   ],
+   "enKeys": [
+    "realisation"
+   ],
+   "f0": 272,
+   "f1": 331
+  },
+  {
+   "i": 4,
+   "part": "voice",
+   "verse": 0,
+   "ar": "بيفهم أن مو كل شيء يحتاج إصلاح",
+   "en": "they begin to understand that not everything needs fixing.",
+   "keys": [
+    "إصلاح"
+   ],
+   "enKeys": [
+    "not",
+    "everything"
+   ],
+   "f0": 331,
+   "f1": 457
+  },
+  {
+   "i": 5,
+   "part": "voice",
+   "verse": 0,
+   "ar": "بعض الأشياء تحتاج قبول",
+   "en": "Some things require acceptance.",
+   "keys": [
+    "قبول"
+   ],
+   "enKeys": [
+    "acceptance"
+   ],
+   "f0": 457,
+   "f1": 533
+  },
+  {
+   "i": 6,
+   "part": "voice",
+   "verse": 0,
+   "ar": "يتقبلها الواحد ويتعايش معها",
+   "en": "You simply accept them and learn to live with them.",
+   "keys": [
+    "ويتعايش"
+   ],
+   "enKeys": [
+    "accept",
+    "live"
+   ],
+   "f0": 533,
+   "f1": 624
+  },
+  {
+   "i": 7,
+   "part": "voice",
+   "verse": 0,
+   "ar": "وبعضها تحتاج مسافة",
+   "en": "And some things require distance.",
+   "keys": [
+    "مسافة"
+   ],
+   "enKeys": [
+    "distance"
+   ],
+   "f0": 624,
+   "f1": 694
+  },
+  {
+   "i": 8,
+   "part": "voice",
+   "verse": 0,
+   "ar": "بينه وبينها مسافة ويعيش",
+   "en": "You put some distance between you and them, and carry on.",
+   "keys": [
+    "ويعيش"
+   ],
+   "enKeys": [
+    "carry",
+    "on"
+   ],
+   "f0": 694,
+   "f1": 778
+  },
+  {
+   "i": 9,
+   "part": "voice",
+   "verse": 0,
+   "ar": "وبعضها تحتاج",
+   "en": "And some things require",
+   "keys": [
+    "تحتاج"
+   ],
+   "enKeys": [
+    "require"
+   ],
+   "f0": 778,
+   "f1": 835
+  },
+  {
+   "i": 10,
+   "part": "voice",
+   "verse": 0,
+   "ar": "أنه يتركها للوقت",
+   "en": "that you leave them to time,",
+   "keys": [
+    "للوقت"
+   ],
+   "enKeys": [
+    "time"
+   ],
+   "f0": 835,
+   "f1": 895
+  },
+  {
+   "i": 11,
+   "part": "voice",
+   "verse": 0,
+   "ar": "والوقت يتكفل بإصلاحها",
+   "en": "and let time take care of them.",
+   "keys": [
+    "والوقت"
+   ],
+   "enKeys": [
+    "time"
+   ],
+   "f0": 895,
+   "f1": 970
+  },
+  {
+   "i": 12,
+   "part": "voice",
+   "verse": 0,
+   "ar": "لأن الوقت، سبحان الله",
+   "en": "Because time, SubhanAllah,",
+   "keys": [
+    "سبحان الله"
+   ],
+   "enKeys": [
+    "SubhanAllah"
+   ],
+   "f0": 970,
+   "f1": 1047
+  },
+  {
+   "i": 13,
+   "part": "voice",
+   "verse": 0,
+   "ar": "تلقاه يصلح ويرتب ويضبط",
+   "en": "has a way of healing and putting things into place.",
+   "keys": [
+    "يصلح"
+   ],
+   "enKeys": [
+    "healing"
+   ],
+   "f0": 1047,
+   "f1": 1123
+  },
+  {
+   "i": 14,
+   "part": "voice",
+   "verse": 0,
+   "ar": "اللي أنت حاولت فيه مرة ومرة ولا صلح",
+   "en": "The very things you tried a hundred times to fix, but couldn't.",
+   "keys": [
+    "حاولت"
+   ],
+   "enKeys": [
+    "tried",
+    "hundred"
+   ],
+   "f0": 1123,
+   "f1": 1227
+  },
+  {
+   "i": 15,
+   "part": "quran",
+   "verse": 5,
+   "ar": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "en": "For indeed, with hardship [will be] ease [i.e., relief].",
+   "keys": [
+    "يُسْرًا"
+   ],
+   "enKeys": [
+    "ease"
+   ],
+   "f0": 1238,
+   "f1": 1363
+  },
+  {
+   "i": 16,
+   "part": "quran",
+   "verse": 6,
+   "ar": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "en": "Indeed, with hardship [will be] ease.",
+   "keys": [
+    "يُسْرًا"
+   ],
+   "enKeys": [
+    "ease"
+   ],
+   "f0": 1365,
+   "f1": 1507
+  },
+  {
+   "i": 17,
+   "part": "quran",
+   "verse": 7,
+   "ar": "فَإِذَا فَرَغْتَ",
+   "en": "So when you have finished [your duties],",
+   "keys": [
+    "فَرَغْتَ"
+   ],
+   "enKeys": [
+    "finished"
+   ],
+   "f0": 1509,
+   "f1": 1560
+  },
+  {
+   "i": 18,
+   "part": "quran",
+   "verse": 7,
+   "ar": "فَٱنصَبْ",
+   "en": "then stand up [for worship].",
+   "keys": [
+    "فَٱنصَبْ"
+   ],
+   "enKeys": [
+    "stand",
+    "up"
+   ],
+   "f0": 1560,
+   "f1": 1646
+  },
+  {
+   "i": 19,
+   "part": "quran",
+   "verse": 8,
+   "ar": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+   "en": "And to your Lord direct [your] longing.",
+   "keys": [
+    "رَبِّكَ"
+   ],
+   "enKeys": [
+    "Lord",
+    "longing"
+   ],
+   "f0": 1648,
+   "f1": 1755
+  }
+ ],
+ "tags": [
+  {
+   "verse": 5,
+   "t0": 41.27,
+   "t1": 43.87
+  },
+  {
+   "verse": 6,
+   "t0": 45.5,
+   "t1": 48.1
+  },
+  {
+   "verse": 7,
+   "t0": 50.3,
+   "t1": 52.9
+  },
+  {
+   "verse": 8,
+   "t0": 54.93,
+   "t1": 57.53
+  }
+ ],
+ "tagText": "ASH-SHARH 94:{v}",
+ "cardLines": [
+  "Quran 94:5-8",
+  "Recitation: Sheikh Yasser Al-Dossari",
+  "Translation: Saheeh International"
+ ]
+}
